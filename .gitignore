@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.env
+models/*.joblib
+data/raw/
+data/processed/
+data/eda/
+data/previsoes/
