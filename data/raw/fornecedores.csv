@@ -1,0 +1,7 @@
+﻿id_fornecedor,nome,prazo_dias,lote_minimo
+1,Fornecedor 01,4,20
+2,Fornecedor 02,10,10
+3,Fornecedor 03,8,20
+4,Fornecedor 04,4,20
+5,Fornecedor 05,5,5
+6,Fornecedor 06,9,20

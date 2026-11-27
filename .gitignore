@@ -5,8 +5,4 @@ __pycache__/
 .ipynb_checkpoints/
 .vscode/
 .env
-models/*.joblib
-data/raw/
-data/processed/
-data/eda/
-data/previsoes/
+.streamlit/secrets.toml

@@ -1,0 +1,31 @@
+﻿id_produto,descricao,categoria,id_fornecedor,custo_unitario,preco_venda,volume_m3,validade_dias,perfil_simulado,demanda_base
+1,Soja precoce,Sementes,5,388.93,505.61,0.015,730,sazonal,3.6
+2,Soja tardia,Sementes,5,465.95,605.74,0.067,365,sazonal,2.59
+3,Milho híbrido,Sementes,6,292.88,380.74,0.067,180,sazonal,6.31
+4,Milho safrinha,Sementes,1,199.85,259.81,0.072,730,intermitente,2.36
+5,Trigo,Sementes,3,252.03,327.64,0.017,180,sazonal,6.21
+6,Aveia,Sementes,3,484.89,630.36,0.033,180,sazonal,2.33
+7,Feijão,Sementes,5,95.41,124.03,0.022,365,sazonal,4.06
+8,Sorgo,Sementes,4,422.2,548.86,0.028,730,intermitente,6.63
+9,Ureia 50 kg,Fertilizantes,6,215.18,279.73,0.056,180,regular,2.4
+10,NPK 08-20-20,Fertilizantes,5,38.42,49.95,0.055,730,intermitente,6.47
+11,NPK 04-14-08,Fertilizantes,4,248.4,322.92,0.015,365,regular,5.68
+12,KCl 50 kg,Fertilizantes,6,254.06,330.28,0.062,365,sazonal,4.88
+13,MAP 50 kg,Fertilizantes,5,295.03,383.54,0.007,180,sazonal,2.5
+14,Superfosfato,Fertilizantes,6,224.97,292.46,0.023,730,regular,2.97
+15,Calcário 50 kg,Fertilizantes,3,171.52,222.98,0.047,365,intermitente,5.65
+16,Sulfato de amônio,Fertilizantes,3,223.97,291.16,0.018,730,regular,1.63
+17,Glifosato 20 L,Herbicidas,5,370.9,482.17,0.017,365,sazonal,2.07
+18,"2,4-D 5 L",Herbicidas,3,358.79,466.43,0.034,365,sazonal,5.41
+19,Atrazina 5 L,Herbicidas,6,203.24,264.21,0.014,180,baixo_giro,7.36
+20,Clethodim 1 L,Herbicidas,3,360.36,468.47,0.078,180,intermitente,6.02
+21,Dicamba 5 L,Herbicidas,5,243.95,317.13,0.012,180,baixo_giro,4.19
+22,Azoxistrobina 5 L,Fungicidas,5,129.1,167.83,0.048,180,regular,7.0
+23,Tebuconazol 5 L,Fungicidas,3,387.71,504.02,0.037,730,sazonal,5.09
+24,Mancozebe 1 kg,Fungicidas,4,337.18,438.33,0.036,180,regular,4.46
+25,Trifloxistrobina 1 L,Fungicidas,4,188.39,244.91,0.013,180,sazonal,2.19
+26,Lambda-cialotrina 1 L,Inseticidas,6,465.18,604.73,0.031,365,sazonal,1.16
+27,Imidacloprido 1 L,Inseticidas,3,480.73,624.95,0.064,365,regular,4.41
+28,Acetamiprido 1 kg,Inseticidas,3,263.18,342.13,0.048,730,sazonal,2.87
+29,Adjuvante 1 L,Outros,4,189.18,245.93,0.038,365,regular,6.78
+30,Inoculante para soja,Outros,4,451.71,587.22,0.047,180,regular,5.71
